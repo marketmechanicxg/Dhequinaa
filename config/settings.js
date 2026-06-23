@@ -65,8 +65,7 @@ const LETTER_PARAGRAPHS = [
   "Happy birthday to the queen of my heart! ",
   "Today is a celebration of you and the incredible impact you have on everyone around you",
   "You deserve the world and then some. I hope this year gives you the strength and opportunity to conquer every goal and achieve everything you’ve been striving for. ",
-  "Keep shining bright, and remember that through every high and low, I am always here to support, love, and stand by you."
-"I hope you always happy, my love",
+  "Keep shining bright, and remember that through every high and low, I am always here to support, love, and stand by you I hope you always happy, my love."
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
